@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Ganesh M
 
 ### 🌐 Network Support Aspirant | 💻 Diploma in Computer Engineering (2024–2027) | 📡 IoT & SD-WAN Builder
-Motivated Computer Engineering diploma student at **Ramakrishna Mission Polytechnic College, Chennai (85%)**, with hands-on experience in networking, routing & switching, cybersecurity fundamentals, and IoT automation—including state-level hackathon participation. Seeking an entry-level **Network Support Engineer** or **IT Support** role.
+Motivated Computer Engineering diploma student at **Ramakrishna Mission Polytechnic College, Chennai (85%)**, with hands-on experience in networking, routing & switching, cybersecurity fundamentals, and IoT automation—including state-level hackathon participation. Quick learner with strong problem-solving and teamwork skills, seeking an entry-level **Network Support Engineer** or **IT Support** role.
 
 ---
 
@@ -21,8 +21,8 @@ Motivated Computer Engineering diploma student at **Ramakrishna Mission Polytech
 ![Subnetting](https://img.shields.io/badge/Subnetting-0284C7?style=for-the-badge)
 ![VLANs](https://img.shields.io/badge/VLANs-0369A1?style=for-the-badge)
 ![Routing & Switching](https://img.shields.io/badge/Routing%20%26%20Switching-0F766E?style=for-the-badge)
-![DNS / DHCP](https://img.shields.io/badge/DNS%20%2F%20DHCP-1D4ED8?style=for-the-badge)
-![ACLs & Firewall](https://img.shields.io/badge/ACLs%20%26%20Firewall-B91C1C?style=for-the-badge)
+![DNS / DHCP / HTTP](https://img.shields.io/badge/DNS%20%2F%20DHCP%20%2F%20HTTP-1D4ED8?style=for-the-badge)
+![ACLs & Firewall Rules](https://img.shields.io/badge/ACLs%20%26%20Firewall-B91C1C?style=for-the-badge)
 ![CCNA](https://img.shields.io/badge/CCNA-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
 
 ### 💻 Languages & Databases
@@ -31,32 +31,65 @@ Motivated Computer Engineering diploma student at **Ramakrishna Mission Polytech
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### 🔌 IoT & Operating Systems
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino%20UNO-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+### 🔌 Operating Systems & IoT
 ![Windows 10](https://img.shields.io/badge/Windows%2010-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32%20(Basics)-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino%20UNO-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
-### 🧰 Simulation & Developer Tools
+### 🧰 Technical Tools
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge)
 ![GNS3](https://img.shields.io/badge/GNS3-0D2C40?style=for-the-badge)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![PyCharm](https://img.shields.io/badge/PyCharm-21D789?style=for-the-badge&logo=pycharm&logoColor=black)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/Oracle%20VirtualBox-183A61?style=for-the-badge)
+![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Oracle VirtualBox](https://img.shields.io/badge/Oracle%20VirtualBox-183A61?style=for-the-badge)
 
 ---
 
-## 📌 Featured Projects
-- **SD-WAN (Software-Defined Wide Area Network) — State-Level Hackathon:** Designed and implemented an SD-WAN architecture for centralized control, dynamic path selection, and policy-based traffic routing across multiple branches.
-- **Automatic Solar Panel Cleaning Machine — Academic Project:** Built with Arduino UNO R3 & ESP32, INA219/LDR/DHT11 sensors, 12V mist spray pump, and L298N roller to automate cleaning on power loss.
-- **Book Management System — Mini Project:** Web-based inventory, issuing, return, and database-backed member management system.
+## 📌 Detailed Project Breakdown
+
+### 1. 🌐 SD-WAN (Software-Defined Wide Area Network) — *State-Level Hackathon*
+- **Domain:** Enterprise Networking & Security
+- **Overview:** Designed and implemented an SD-WAN architecture to optimize network connectivity, centralized control, and traffic routing across multiple branches.
+- **Key Highlights:**
+  - Dynamic path selection for faster and more reliable multi-branch communication.
+  - Policy-based management to enhance overall network performance, reliability, and security.
+  - Demonstrates centralized management of uptime, traffic prioritization, and security policies.
+
+### 2. ☀️ Automatic Solar Panel Cleaning Machine — *Academic Project*
+- **Domain:** IoT, Embedded Systems & Hardware Automation
+- **Overview:** Built an automated cleaning system that monitors solar panel efficiency wirelessly and restores output with minimal water usage when power loss is detected.
+- **Key Highlights:**
+  - Uses **Arduino UNO R3** and **ESP32** for control and wireless monitoring.
+  - Integrates **INA219**, **LDR**, and **DHT11** sensors to track power, light, and environmental conditions.
+  - Automates a **12V mist spray pump** and **L298N-driven microfiber roller** to trigger cleaning on efficiency drops.
+  - **Technologies:** Python, C, HTML.
+
+### 3. 📚 Book Management System — *Mini Project*
+- **Domain:** Web Application & Database Management
+- **Overview:** Developed a web-based application to efficiently manage book inventory, records, issuing, and returns.
+- **Key Highlights:**
+  - Database integration to accurately store, search, and update book and member details.
+  - Reduces manual ledger errors and improves record-tracking speed.
+  - **Technologies:** Python, C, HTML, MySQL.
 
 ---
 
-## 🎓 Education & Credentials
-- **Diploma in Computer Engineering (2024–2027):** Ramakrishna Mission Polytechnic College, Chennai — **85%**
-- **SSLC (2023–2024):** DKZP Govt High School, Polali, Karnataka — **66.72%**
-- **Certifications & Programs:** Information Network Cabling, C Programming, Cybersecurity, IT Network System Administration, AI (Intermediate), IoT, Naan Mudhalvan courses, REC Class, Online Cisco & Govt Certifications.
+## 🎓 Education
+
+| Course | Institution | Year | Percentage |
+| :--- | :--- | :---: | :---: |
+| **Diploma in Computer Engineering** | Ramakrishna Mission Polytechnic College, Mylapore, Chennai - 04 | 2024–2027 | **85%** |
+| **SSLC** | Dakshina Kannada Zilla Panchayat Govt High School, Polali, KSEAB, Karnataka | 2023–2024 | **66.72%** |
+
+---
+
+## 🏆 Certifications, Co-Curricular & Awards
+
+- **Certifications:** Information Network Cabling • C Programming Training • Cybersecurity • IT Network System Administration • AI (Intermediate) • IoT (Internet of Things)
+- **Co-Curricular Activities:** Attended "REC Class" • Naan Mudhalvan Courses (*IT Network System Administrator, IT Infrastructure Cabling, Industrial Metaverse*)
+- **Awards:** State-Level Hackathon Competition Participant • Cisco Online Certifications • Government Online Certification
 
 ---
 
@@ -68,9 +101,14 @@ Motivated Computer Engineering diploma student at **Ramakrishna Mission Polytech
 ---
 
 ## 🤝 Open to Opportunities
-- Interested in **Network Support Engineer**, **IT Support Engineer**, and **Junior Systems/Cloud Administrator** roles.
+- Interested in **Network Support Engineer**, **IT Support Engineer**, and **Junior Systems / Cloud Administrator** roles.
+- **Soft Skills:** Teamwork • Leadership • Problem Solving • Time Management
 - **Languages:** Kannada • English • Hindi • Tamil
 - **Location:** Dharwad / Hubballi, Karnataka & Chennai, Tamil Nadu
 
-💜 *Building, Learning, and Growing Every Day.*  
-⭐ *Thanks for visiting my profile!*
+---
+
+<p align="center">
+  💜 <b>Building, Learning, and Growing Every Day.</b><br/>
+  ⭐ <i>Thanks for visiting my profile!</i>
+</p>
